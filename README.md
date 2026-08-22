@@ -49,6 +49,13 @@ $env:TANKI_DIR = "D:\Games\Tanki"
 $env:TANKI_VERSION = "1.44.0.0"
 .\build_hpsport.bat
 ```
+### Скриншоты
+
+<img width="1920" height="1080" alt="HPSport1" src="https://github.com/user-attachments/assets/943848bd-8cea-40a4-b25d-98b14de7771e" />
+
+<img width="1920" height="1080" alt="HPSport2" src="https://github.com/user-attachments/assets/41d6546d-662d-4415-9d66-459a3032b448" />
+
+<img width="1920" height="1080" alt="HPSport3" src="https://github.com/user-attachments/assets/79b30a6a-880d-4300-89c7-735a18cca8ef" />
 
 ### Структура исходников
 
