@@ -1,0 +1,123 @@
+{
+    "enable": true,
+    "nativebar": {
+        "enable": true,
+        "dumpChildren": true,
+        "showNativeBars": true,
+        "hideNativeDiamonds": false,
+        "barThickPx": 42,
+        "barFullWPx": 248,
+        "barInnerGapPx": 50,
+        "scoreOffsetYPx": 8,
+        "supremacyOffsetYPx": 6,
+        "captureOffsetYPx": 32,
+        "supremacyColorEnable": true,
+        "barTopYPx": 9,
+        "sumTFAllyX": -316,
+        "sumTFEnemyX": 244,
+        "sumTFY": 11,
+        "sumTFScale": 1.4,
+        "barColorAlly": [68, 114, 196, 255],
+        "barColorEnemy": [185, 66, 66, 255],
+        "gradient": false,
+        "allyBarOffsetXPx": 0,
+        "enemyBarOffsetXPx": 0,
+        "diamondsOffsetYPx": 39,
+        "sumEnable": false,
+        "sumYPx": 16,
+        "sumXOffsetPx": 215,
+        "sumFont": "default_big.font",
+        "sumColor": [255, 255, 255, 255]
+    },
+    "top": {
+        "enable": false,
+        "topYPx": 16,
+        "topXOffsetPx": 215,
+        "font": "default_big.font",
+        "allyTextColor": [255, 255, 255, 255],
+        "enemyTextColor": [255, 255, 255, 255]
+    },
+    "topbar": {
+        "enable": false,
+        "hideNativeDiamonds": false,
+        "yPx": 24,
+        "barWidthPx": 282,
+        "barHeightPx": 48,
+        "centerGapPx": 56,
+        "sumInsetPx": 38,
+        "basePadPx": 5,
+        "plateMaterialFX": "BLEND",
+        "opacityLayers": 4,
+        "diamondsOffsetYPx": 44,
+        "hideNativeHpStrips": true,
+        "centerBaseEnable": false,
+        "trackEnable": true,
+        "trackTexture": "gui/maps/krysys_track.dds",
+        "centerBaseHeightPx": 30,
+        "allyTexture": "gui/maps/krysys_ally.dds",
+        "enemyTexture": "gui/maps/krysys_enemy.dds",
+        "baseTexture": "gui/maps/krysys_dark.dds",
+        "font": "default_big.font",
+        "textColor": [255, 255, 255, 255],
+        "teamNames": {
+            "enable": false,
+            "ally": "",
+            "enemy": "",
+            "font": "default_medium.font",
+            "insetPx": 14,
+            "allyColor": [235, 240, 255, 255],
+            "enemyColor": [255, 235, 235, 255]
+        }
+    },
+    "team": {
+        "enable": false,
+        "skin": "wgl",
+        "displayMainGun": false,
+        "displayDamage": false,
+        "displayDifference": false,
+        "texts": {}
+    },
+    "ears": {
+        "enable": true,
+        "hideDeadPlayers": true,
+        "displayByALT": false,
+        "gradient": true,
+        "left": {
+            "healthBar": {
+                "enable": true,
+                "skin": "shine",
+                "size": [46, 17],
+                "position": [63, 5]
+            },
+            "label": {
+                "enable": true,
+                "size": [46, 17],
+                "position": [63, 3],
+                "text": "<p align=\"center\"><font face=\"$TitleFont\" size=\"13\" color=\"#FFFFFF\"><b>{{hp_current}}</b></font></p>"
+            }
+        },
+        "right": {
+            "healthBar": {
+                "enable": true,
+                "skin": "shine",
+                "size": [46, 17],
+                "position": [-110, 5]
+            },
+            "label": {
+                "enable": true,
+                "size": [46, 17],
+                "position": [-110, 3],
+                "text": "<p align=\"center\"><font face=\"$TitleFont\" size=\"13\" color=\"#FFFFFF\"><b>{{hp_current}}</b></font></p>"
+            }
+        },
+        "shadow": {
+            "enable": true,
+            "distance": 0,
+            "angle": 0,
+            "color": "000000",
+            "alpha": 100,
+            "blur": 3,
+            "strength": 3
+        }
+    }
+}
